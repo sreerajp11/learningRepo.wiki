@@ -2,7 +2,7 @@
 * **Sliding window**  : Subarrays/substrings (Fixed or variable size)
 * **Two pointers**   : Pairs in arrays, merging, linked lists
 * **Fast and slow pointers (Floyd's)** : Detecting cycles in linkedlist or ciruclar arrays
-* ** Cyclic Sort** : Arrange with range [0..n] or [1..n]
+* **Cyclic Sort** : Arrange with range [0..n] or [1..n]
 * **In-place Reversal of Linked List** : Reversing part/all of linked lists
 * **Merge intervals** : Merging ranges, overlapping tasks
 * **Binary search** : Search in sorted arrays, upper/lower bound
