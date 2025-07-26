@@ -1,4 +1,4 @@
-## # Types of patterns - and their use cases(or it helps with)
+## Tpes of patterns - and their use cases(or it helps with)
 * **Sliding window**  : Subarrays/substrings (Fixed or variable size)
 * **Two pointers**   : Pairs in arrays, merging, linked lists
 * **Fast and slow pointers (Floyd's)** : Detecting cycles in linkedlist or ciruclar arrays
